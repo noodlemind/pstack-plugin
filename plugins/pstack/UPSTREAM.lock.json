@@ -1,11 +1,11 @@
 {
   "repository": "https://github.com/cursor/plugins",
-  "commit": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9",
-  "pstack_version": "0.15.46",
+  "commit": "a19705b938adff9da71d626b13e8c7901370f8ef",
+  "pstack_version": "0.15.51",
   "license": "MIT",
   "author": "Lauren Tan",
   "companion": "cursor-team-kit",
   "companion_copyright": "2026 Cursor",
-  "previous_commit": "e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a",
+  "previous_commit": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9",
   "update_status": "reviewed"
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.51-openai.10
+
+- Update to Lauren Tan’s pstack 0.15.51 at `a19705b938adff9da71d626b13e8c7901370f8ef`. Add `reframe` and `no-prose`, and compile Lean 4 proofs into charts inside `statechart`.
+- Keep the Codex setup flow, adapter homepage, and loopback-only bot UI. Eval dispatch uses a native-plan seat. A judge from another vendor remains required and is unmet on an OpenAI-only host.
+- [Release review](docs/upstream-0.15.51.md).
+
 ## 0.15.46-openai.9
 
 - Update to Lauren Tan’s pstack 0.15.46. Add statechart model checking, formal verification skill creation and maintenance, poteto-help, sharpen, in-your-own-words, ketchup and ketchup-video.

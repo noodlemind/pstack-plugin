@@ -1,86 +1,68 @@
 {
-  "commit": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9",
-  "previous_commit": "e43c7ee26e0038c6c1fa8380dd34ce86ff94cb2a",
-  "pstack_version": "0.15.46",
-  "adapter_version": "0.15.46-openai.9",
-  "review_date": "2026-11-22",
+  "commit": "a19705b938adff9da71d626b13e8c7901370f8ef",
+  "previous_commit": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9",
+  "pstack_version": "0.15.51",
+  "adapter_version": "0.15.51-openai.10",
+  "review_date": "2026-12-05",
   "upstream_delta": {
-    "added": 422,
-    "modified": 91,
-    "deleted": 30,
-    "unchanged_companion_files": 29
+    "added": 90,
+    "modified": 14,
+    "deleted": 0,
+    "unchanged_companion": "cursor-team-kit"
   },
   "resolved_conflicts": [
     {
       "path": "pstack/README.md",
-      "resolution": "Keep Codex installation and recovery instructions and point to the new skills and prerequisites."
+      "resolution": "Keep the Codex installation and recovery instructions. Name reframe, no-prose, and Lean 4 proof charts, and keep the Java/TLC and Lean v4.34.1 prerequisites."
     },
     {
-      "path": "pstack/automations/benny/FOR_AGENTS.md",
-      "resolution": "Keep project-scoped configuration and local coordinator ownership of delivery. Resolve upstream provider and agent terms through the native execution contract."
+      "path": "pstack/skills/poteto-help/SKILL.md",
+      "resolution": "Keep Codex setup, explicit budget choice, and links to this repository. Add /no-prose and the Lean statechart description. Keep the loopback-only bot UI description."
     },
     {
-      "path": "pstack/skills/benchmark-checklist/SKILL.md",
-      "resolution": "Retain the updated evidence questions and platform-specific ways to collect measurements."
-    },
-    {
-      "path": "pstack/skills/make-bot-ui/SKILL.md",
-      "resolution": "Keep the local preview and explicit project setup under the native executor."
-    },
-    {
-      "path": "pstack/skills/setup-pstack/SKILL.md",
-      "resolution": "Retain explicit native model and reasoning settings and the optional project verification workflows."
+      "path": "pstack/skills/poteto-mode/playbooks/eval.md",
+      "resolution": "Take the upstream controls for preregistration, a control arm, ablation, repeated trials, deterministic grading, and intention-to-treat. Dispatch work uses a supported lower-effort seat from the native plan. Adherence checks use host-provided records in the active workspace and stay unverified when the host does not expose them. The judge still comes from another vendor."
     }
   ],
   "behavior_review": [
     {
-      "scope": "statechart",
-      "changes": 410,
-      "review": "The POSIX launcher, TypeScript compiler and test corpus ship together. The corpus covers successful models and counterexamples. Native Windows invokes the Node entry point directly."
+      "scope": "statechart Lean 4",
+      "changes": 93,
+      "review": "The Lean compiler, passes, corpus, and non-live tests ship with the existing statechart launcher. Live elaboration needs Lean v4.34.1 and was not run. The first TLA+ run can still install TLC and Java; this review used a local TLC 1.7.4 jar."
     },
     {
-      "scope": "poteto-mode",
-      "changes": 33,
-      "review": "Program-scale work follows figure-it-out after the removal of the Bun orchestrator. Preserve saved frontier access. Support tasks from numbered steps, bullets and prose. Preserve executable bits and test the PR watcher and statechart."
+      "scope": "reframe, no-prose, help, and eval",
+      "changes": 5,
+      "review": "Import reframe and no-prose with the adapter contract header. no-prose still inventories .cursor/rules and asks for a judge from another vendor. Help keeps Codex setup. Eval does not seed a model id."
     },
     {
-      "scope": "other pstack skills",
-      "changes": 79,
-      "review": "Import new formal verification, prompt, help and operator-briefing skills and simplified procedures and principles. Retain host-scoped model choices, project-scoped history and native dispatch."
-    },
-    {
-      "scope": "Benny",
-      "changes": 4,
-      "review": "Keep triage and delivery project-scoped and subject to coordinator authorization."
-    },
-    {
-      "scope": "guides, agents, readme and manifests",
-      "changes": 17,
-      "review": "Retain upstream originals, publish Codex manifests under the fork identity and adapt setup, worker dispatch and release information."
+      "scope": "guides and manifests",
+      "changes": 6,
+      "review": "Guide pages name the new skills and Lean charts. Both Codex manifests and the runtime packages advance together to 0.15.51-openai.10. The adapter homepage stays https://github.com/noodlemind/pstack-plugin."
     }
   ],
   "installed_workflow_evidence": {
-    "host": "Isolated Codex CLI 0.172.0-alpha.2 on Linux",
-    "fresh_install": "Installed the candidate as pstack@pstack-release-review. Verified 582 source hashes, both licenses, and 82 packaged skills in the installed cache.",
-    "fresh_setup": "Explicit budget required. Small then medium persisted. Executed a real verification command and recovered the checkpoint in a fresh process.",
+    "host": "Linux helper processes and local toolchains. No live Codex profile was used.",
+    "fresh_setup": "Separate helper processes rejected an unconfigured budget, persisted small then medium, ran a real verification command, and recovered the checkpoint. No daemon or provider was invoked.",
     "limits": [
-      "Personal installations and accounts were outside the test.",
-      "Native Windows execution, live cloud scheduling, external provider panels and live team automation delivery were not exercised."
+      "A live Codex marketplace install and upgrade were not repeated for this pin.",
+      "Live Lean v4.34.1 elaboration was not run. Eighteen statechart cases skipped.",
+      "Native Windows, a Codex Cloud scheduler, a cross-provider panel, and live team automation delivery were not exercised."
     ],
-    "upgrade": "Upgraded 0.15.9-openai.8, then repeated the install. All 60 retired paths disappeared. An unrelated marketplace entry, a custom file and the saved medium budget survived. Modified retained and retired files each stopped an upgrade before changing the old installation.",
-    "installed_statechart": "Executed the installed launcher against TLC 1.7.4. The four-state, three-transition fixture produced the exact expected chart and report.",
-    "role_compatibility": "New setup accepts the nine current roles. Previously selected legacy roles are preserved on reconfiguration.",
-    "earlier_upgrade": "An isolated clean install of 0.15.5-openai.7 also upgraded directly, with all 582 source hashes verified.",
     "checks": {
       "adapter_tests_passed": 136,
       "release_checks_passed": 11,
+      "upstream_files_verified": 672,
+      "installed_skills": 84,
       "watch_pr_tests_passed": 54,
       "watch_pr_strict_typecheck": "passed",
-      "statechart_tests_with_live_tlc_passed": 407,
-      "statechart_tests_with_live_tlc_skipped": 0,
-      "tlc_version": "1.7.4"
-    },
-    "failed_upgrade_retry": "Using an isolated Codex configuration, allowed marketplace registration, injected a plugin-add failure, confirmed previous local source, cache and configuration, then retried successfully."
+      "bun_version": "1.2.4",
+      "statechart_tests_passed": 506,
+      "statechart_tests_skipped": 18,
+      "statechart_skip_reason": "LEAN_SYSROOT unset",
+      "tlc_version": "1.7.4",
+      "tlc_ci_cases": "Counter and CounterDeadlock passed"
+    }
   },
-  "review_document": "docs/upstream-0.15.46.md"
+  "review_document": "docs/upstream-0.15.51.md"
 }

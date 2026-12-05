@@ -45,6 +45,6 @@ The repository contains source and synthetic tests, not personal configuration, 
 
 ## Status and development
 
-Adapter version **0.15.46-openai.9** pins upstream **0.15.46** at `7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9`. The package includes 82 installed skills and 22 playbooks. This update brings the TLA+ statechart compiler, formal verification skills, status briefings and the upstream move to agent-led orchestration. See the [update review](docs/upstream-0.15.46.md) for compatibility changes and verification.
+Adapter version **0.15.51-openai.10** pins upstream **0.15.51** at `a19705b938adff9da71d626b13e8c7901370f8ef`. This is an unofficial Codex adaptation, not a Cursor, OpenAI, or Lauren Tan release. The package includes 84 installed skills and 22 playbooks. This update adds `reframe`, `no-prose`, and Lean 4 proof charts on top of the 0.15.46 statechart and orchestration import. See the [update review](docs/upstream-0.15.51.md).
 
 [Coverage](plugins/pstack/references/behavior-coverage.md) distinguishes tested behavior from live cloud, native scheduling, cross-provider and team-integration gaps. [Verification](docs/verification.md) describes reproducible checks. [Roadmap](ROADMAP.md) and GitHub issues track remaining work. [Contributing](CONTRIBUTING.md) explains reviews and releases; [upstream updates](plugins/pstack/references/upstream-updates.md) explains how to absorb changes without discarding the port.

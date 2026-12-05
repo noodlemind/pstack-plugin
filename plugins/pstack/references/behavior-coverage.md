@@ -1,10 +1,10 @@
 # pstack behavior coverage — native execution design
 
-Current package: **0.15.46-openai.9**. Upstream pin: `7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9` (pstack 0.15.46). This independent port executes inside the current coding host. All original source files, both MIT licenses and attribution remain preserved. Private development receipts are not published. Current checks are reproducible from this source tree; live-host coverage is identified separately.
+Current package: **0.15.51-openai.10**. Upstream pin: `a19705b938adff9da71d626b13e8c7901370f8ef` (pstack 0.15.51). This independent port executes inside the current coding host. All original source files, both MIT licenses and attribution remain preserved. Private development receipts are not published. Current checks are reproducible from this source tree; live-host coverage is identified separately.
 
 | Upstream capability | Current implementation | Evidence and limits |
 | --- | --- | --- |
-| Skills, playbooks, principles, four agents | 82 installed skills, 22 playbooks and four agent-role skills; original engineering steps retained with a host execution contract | Native plugin discovery; original archive hash verification; installed skill directory and upstream inventory |
+| Skills, playbooks, principles, four agents | 84 installed skills, 22 playbooks and four agent-role skills; original engineering steps retained with a host execution contract | Native plugin discovery; original archive hash verification; installed skill directory and upstream inventory |
 | Correct | Scoped history, mistake classes, architecture/types/lint/tests before docs, rule-to-enforcement table | Release updater corrections and negative regression fixtures; no claim of exhaustive repository history mining |
 | Benchmark checklist and Explain the Number | Seven evidence questions, interleaved repeats, error/work counts, platform-specific profiler guidance | Invalid skipped-work benchmark inspected in an installed workflow; broader model judgment remains unverified |
 | Sticky poteto-mode and routing | Scoped persistent mode, playbook selection, trusted context hooks; explicit context reads when hooks unavailable | Existing mode/routing tests plus fresh installed native workflow. Cloud automatic hooks are not assumed |
@@ -25,9 +25,9 @@ Current package: **0.15.46-openai.9**. Upstream pin: `7a583913eb1b8d1a0ee76753d1
 | deslop, control-cli, control-ui | Preserved team-kit workflows; prefer current host shell/browser; optional local evidence helpers | Existing actual browser/PTY evidence and current runtime tests. A cloud host cannot access desktop-only surfaces |
 | Benny triage/reproduce/fix automations | Native connectors/scheduler, project identities, two repros and bounded draft fix; no public receiver required | Existing gate/repro tests; real project/channel/tracker schedules remain dormant until configured |
 | Weekly review, recall, reflect, workflow extraction | Workspace-scoped checkpoint/history and native authorized history tools | Adapted procedures retained; no scan of unrelated personal histories |
-| Personal installation | Supported local marketplace update; no MCP server/app mapping in installed plugin | 82 skills; no MCP/app registration; supported personal installer preserves unrelated configuration |
+| Personal installation | Supported local marketplace update; no MCP server/app mapping in installed plugin | 84 skills; no MCP/app registration; supported personal installer preserves unrelated configuration |
 | Remote computer access | No remote bridge or endpoint in this source distribution | Manifest/source checks; earlier private development services are not part of this repository |
-| Future upstream updates | Pinned originals, three-way plan/stage, semantic conflict review and preserved adapter policy | Version and archive checks, three-way staging regressions, executable launcher checks, and installed setup/recovery checks; see docs/upstream-0.15.46.md |
+| Future upstream updates | Pinned originals, three-way plan/stage, semantic conflict review and preserved adapter policy | Version and archive checks, three-way staging regressions, executable launcher checks, and installed setup/recovery checks; see docs/upstream-0.15.51.md |
 
 The native host owns permissions and execution. Helper directory scoping is not an OS sandbox. The package starts no network listener during normal setup/state/verification. Optional loopback UI/control helpers are local development tools and must not be published or tunneled.
 
@@ -35,14 +35,15 @@ The adapter tests cover the retained runtime and the new environment policy; the
 
 ## Skill inventory
 
-Each directory in [skills](../skills/) contains a discoverable workflow or role. The [upstream inventory](upstream-inventory.json) records the original paths and hashes. Eight skills arrived in this update.
+Each directory in [skills](../skills/) contains a discoverable workflow or role. The [upstream inventory](upstream-inventory.json) records the original paths and hashes. The rows below are the skills added since upstream 0.15.9. This pin adds `reframe` and `no-prose`, and extends `statechart` to Lean 4 proofs.
 
 | Skills | Use |
 | --- | --- |
-| `statechart` | Run TLC on a TLA+ model and render reachable states and property failures. |
+| `statechart` | Run TLC on a TLA+ model, or compile a Lean 4 proof, and render reachable states, property failures, or unproven gaps. Live Lean v4.34.1 was not executed in this update. |
 | `create-formal-verification-skill`, `maintain-formal-verification-skill` | Build and maintain a project-specific model or proof and relate its properties to running code. |
 | `ketchup`, `ketchup-video` | Brief the operator and optionally prepare a short subtitled video when the host supports the required media tools. |
-| `poteto-help`, `in-your-own-words`, `sharpen` | Find the right workflow, restate the goal, or refine the task before execution. |
+| `poteto-help`, `in-your-own-words`, `sharpen`, `reframe` | Find the right workflow, restate the goal, refine the task, or teach the expert words before execution. |
+| `no-prose` | Audit agent-facing prose, replace enforceable claims with checks, and prune survivors by blinded ablation. A second-vendor judge remains required when ablation runs. |
 
 ## Playbooks, agents, configuration and dependencies
 
@@ -56,7 +57,7 @@ The package contains 22 playbooks. The table records their scope and remaining l
 | autopilot-stack | Inherits autopilot-full, stacks only dependent PRs, and stops for operator handoff at verified green heads |
 | babysit | Native GitHub/gh checks and review remediation; historical read/watch evidence, no authorized mutation target |
 | bug-fix | Reproduce, native fix, actual proof; prior optional CLI repair receipt is historical |
-| eval | Blinded rubric and evidence preserved; project-specific evaluation untested |
+| eval | Upstream controls for preregistration, a control arm, ablation, repeated trials, deterministic checks, and intention-to-treat. Dispatch uses a native-plan seat. A judge from another vendor remains required and is unmet on an OpenAI-only host. Project-specific evaluation untested |
 | feature | Native exploration, architecture, implementation and verification; application-specific run untested |
 | hillclimb | Explicit metric, iteration budget and real measurement; metric target not supplied |
 | investigation | Fresh installed native run completed with real verification and recorded skipped steps |
@@ -79,7 +80,7 @@ Benny retains `setup-benny`, `triage-issue-reports`, `reproduce-and-fix-issues`,
 
 | Mechanism or external dependency | Current handling / evidence |
 | --- | --- |
-| Cursor manifest/skills/agents/rules | Root manifest plus native Codex manifest, 82 packaged skills, optional trusted lifecycle bridge; no MCP/app registration |
+| Cursor manifest/skills/agents/rules | Root manifest plus native Codex manifest, 84 packaged skills, optional trusted lifecycle bridge; no MCP/app registration |
 | pstack-models.mdc, user model prompts, speed/reasoning suffixes | Persistent SQLite configuration with explicit role/budget choices and exact host identifiers; no guessed Cursor model IDs |
 | Task/TodoWrite/background/update_state | Native agent/plan/continuation tools plus durable tasks and checkpoints; actual host restrictions apply |
 | create-skill/context-loader/history | Native skill authoring and scoped task history; no unrelated personal transcript scan |
@@ -102,4 +103,4 @@ Benny retains `setup-benny`, `triage-issue-reports`, `reproduce-and-fix-issues`,
 | Marketplace, hooks and state | Supported personal install, preserved other entries, state outside cache; hooks require host trust, explicit context reads are the fallback |
 | Former MCP SDK/Uvicorn/OAuth/Railway dependencies | Removed from active runtime and private installation; attribution and historical receipts retained only |
 
-Every original source/configuration/template/asset is listed with its path and SHA-256 in `upstream-inventory.json`: 582 original files remain byte-identical. Git records adapter changes separately; tools/check_upstream.py verifies originals. Inventory and preserved instructions alone are not behavioral proof.
+Every original source/configuration/template/asset is listed with its path and SHA-256 in `upstream-inventory.json`: 672 original files remain byte-identical. Git records adapter changes separately; tools/check_upstream.py verifies originals. Inventory and preserved instructions alone are not behavioral proof.
